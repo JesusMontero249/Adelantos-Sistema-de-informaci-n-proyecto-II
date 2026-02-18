@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<meta charset = "utf-8">
+<title> Identificación del estudiante </title>
+<head>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<!-- Cierre del codigo <> </> -->
+
+<style>
+
+
+</style>
+
+<h1 class= "headers"> IDENTIFICACIÓN DEL ESTUDIANTE </h1>
+
+<body>
+
+    <div id="inputs_2"> 
+        
+    <br>
+
+    <!-- Cierre del codigo <> </> -->
+
+    <form action="/PROYECTO II/Informaciones de estudiantes.docx" method="post">
+
+        <form> 
+        <label> Nombres </label>
+        <input type="text" name="Nombres" class="dato" placeholder="Ingrese sus nombres">
+
+        <label> Apellidos </label>
+        <input type="text" name="Apellidos" class="dato" placeholder="Ingrese sus apellidos">
+        <br> <br> <hr> <br> <br>
+
+
+        <label> C.I. </label>
+        <input type="text" name="Cedula" class="dato" placeholder="Ingrese sus número de cedula">
+
+        <label> Numero telefónico</label>
+        <input type="tel" name="Telefono" class="dato" placeholder="Ingrese su numero de telefono">
+        <br> <br> <br> <br>
+
+        <label> F. de nacimiento </label>
+        <input type="date" name="fecha-nacimiento" class="dato">
+
+        <label> Edad </label>
+        <input type="number" name="Edad" min="1" max="120" class="dato">
+        <br> <br> <br> <br>
+
+        <label> Correo electrónico </label>
+        <input type="email" name="gmail" placeholder="Ingrese su correo electronico">
+        <br> <br> <br> <br>
+
+        <label class="dato"> Edo. civil </label>
+        <select> 
+            <option value="Ninguno"> Selecciona: </option>
+            <option value="Soltero(a)"> Soltero(a) </option>
+            <option value="Casado(a)"> Casado(a) </option>
+            <option value="Divorciado(a)"> Divorciado(a) </option>
+            <option value="Viudo(a)"> Viudo(a) </option>
+        </select>
+
+        <label> Código del carnet de la patria </label>
+        <input type="text" name="Carnet patria" placeholder="Ingrese su codigo del carnet de la patria">
+        <br> <br> <hr> <br> <br>
+
+    
+        <label> ¿Trabajas? </label>
+            Sí <input type="checkbox" value="Sí">
+            No <input type="checkbox" value="No">
+        <br> <br>
+
+        <label> ¿Viajas frecuentemente? </label>
+            Sí <input type="checkbox" value="Sí">
+            No <input type="checkbox" value="No">
+
+        <br> <br>
+
+        <label> ¿Te encuentras activo en tus estudios? </label>
+            Sí <input type="checkbox" value="Sí">
+            No <input type="checkbox" value="No">
+        <br> <br> <hr> <br> 
+
+        <button> Enviar formulario </button> 
+        <button type="reset"> Borrar datos </button>
+        <br>
+
+        </form>
+
+
+        <!-- Cierre del codigo <> </> 
+
+        <h2> INFORMACIÓN DEL TRABAJO (SI POSEE) </h2>
+
+        <form>
+
+            <label> ¿Qué trabajas? </label>
+            <input type="text" name="Trabajo" placeholder="Escribe aquí...">
+            <br>
+
+            <label> ¿En dónde? </label>
+            <input type="text" name="Sitio" placeholder="Escribe aquí...">
+            <br>
+
+            <label> Ingresos </label>
+            <input type="number" name="Ingresos" placeholder="Monto" min="0" max="10000">
+            <br>
+
+            <label> ¿De quién recibe los aportes el bachiller? </label>
+            <input type="text" name="Aportador" placeholder="Escribe aquí...">
+            <br>
+
+            <label> ¿Cuánto le asignan en bolívares? </label>
+            <input type="number" name="Bolivares" placeholder="Monto">
+            <br>
+
+            <button type= reset> Borrar datos </button>
+            <br>
+
+        </form>
+
+        -->
+
+            <!-- Se podria organizar mejor como un grupo de opciones, cuales son las ingenierias y licenciaturas-->
+
+        <!-- Como se puede quitar la seleccion de trimestre en el caso del trayecto inicial-->
+        <!-- Como se puede colocar semestre de acuerdo a la carrera en el caso de automotriz-->
+
+
+        </div>
+
+        <!-- Cierre del codigo <> </> 
+
+        <h2> INFORMACION DE LOS FAMILIARES DEL ESTUDIANTE </h2>
+        <br>
+        <form>
+
+            <table> 
+
+                <thead> 
+                    <th> Nombre y apellido </th>
+                    <th> Parentesco </th>
+                    <th> Edad </th>
+                    <th> Instrucción </th> 
+                    <th> Ocupación </th>
+                    <th> Ingreso </th>
+                </thead>
+
+                <tr>
+                    <td> <input type="text" name="Nombre y apellido" placeholder="Ingresa nombre y apellido..."> </input> </td>
+                    <td> <input type=text name="Parentesco" placeholder="Por ejemplo: mama, papa..."> </input> </td>
+                    <td> <input type="number" name="Edad"  min="0" max="120"> </input> </td>
+                    <td> <input type="text" name="Instruccion" placeholder="Por ejemplo: Licenciado(a) en administracion..."> </input> </td>
+                    <td> <input type="text" name="Ocupacion" placeholder="Por ejemplo: asistente virtual..."> </input> </td>
+                    <td> <input type="number" name="Ingreso" min="0"> Dolares </td>
+                </tr>
+
+                <tr>
+                    <td> <input type="text" name="Nombre y apellido" placeholder="Ingresa nombre y apellido..."> </input> </td>
+                    <td> <input type=text name="Parentesco" placeholder="Por ejemplo: mama, papa..."> </input> </td>
+                    <td> <input type="number" name="Edad"  min="0" max="120"> </input> </td>
+                    <td> <input type="text" name="Instruccion" placeholder="Por ejemplo: Licenciado(a) en administracion..."> </input> </td>
+                    <td> <input type="text" name="Ocupacion" placeholder="Por ejemplo: asistente virtual..."> </input> </td>
+                    <td> <input type="number" name="Ingreso" min="0"> Dolares </td>
+                </tr>
+
+                <tr>
+                    <td> <input type="text" name="Nombre y apellido" placeholder="Ingresa nombre y apellido..."> </input> </td>
+                    <td> <input type=text name="Parentesco" placeholder="Por ejemplo: mama, papa..."> </input> </td>
+                    <td> <input type="number" name="Edad"  min="0" max="120"> </input> </td>
+                    <td> <input type="text" name="Instruccion" placeholder="Por ejemplo: Licenciado(a) en administracion..."> </input> </td>
+                    <td> <input type="text" name="Ocupacion" placeholder="Por ejemplo: asistente virtual..."> </input> </td>
+                    <td> <input type="number" name="Ingreso" min="0"> Dolares </td>
+                </tr>
+
+                <tr>
+                    <td> <input type="text" name="Nombre y apellido" placeholder="Ingresa nombre y apellido..."> </input> </td>
+                    <td> <input type=text name="Parentesco" placeholder="Por ejemplo: mama, papa..."> </input> </td>
+                    <td> <input type="number" name="Edad"  min="0" max="120"> </input> </td>
+                    <td> <input type="text" name="Instruccion" placeholder="Por ejemplo: Licenciado(a) en administracion..."> </input> </td>
+                    <td> <input type="text" name="Ocupacion" placeholder="Por ejemplo: asistente virtual..."> </input> </td>
+                    <td> <input type="number" name="Ingreso" min="0"> Dolares </td>
+                </tr>
+
+                <tr>
+                    <td> <input type="text" name="Nombre y apellido" placeholder="Ingresa nombre y apellido..."> </input> </td>
+                    <td> <input type=text name="Parentesco" placeholder="Por ejemplo: mama, papa..."> </input> </td>
+                    <td> <input type="number" name="Edad"  min="0" max="120"> </input> </td>
+                    <td> <input type="text" name="Instruccion" placeholder="Por ejemplo: Licenciado(a) en administracion..."> </input> </td>
+                    <td> <input type="text" name="Ocupacion" placeholder="Por ejemplo: asistente virtual..."> </input> </td>
+                    <td> <input type="number" name="Ingreso" min="0"> Dolares </td>
+                </tr>
+
+            </table>
+            -->
+
+        </form>
+        
+        <!-- Cierre del codigo <> </> 
+         
+        <h2> DATOS ADICIONALES </h2>
+        <form>
+            <textarea
+                rows="6"
+                cols="50"
+                placeholder="Ingresa algún dato opcional por aquí...(500 carácteres máximo)"
+                maxlenght="500">
+            </textarea>
+            <button type="delete"> </button>
+        </form>
+        <br>
+        -->
+
+
+    </form>
+
+</body>

@@ -1,0 +1,151 @@
+body {
+    display: grid;
+    place-items: center;
+    background-color: rgb(255, 98, 0);
+
+}
+
+.inputs_tabla {
+    font-size: 10px;
+} 
+
+td, th { 
+     padding: 5px;
+     font-size: 12px;
+     text-align: center;
+    }
+
+#inicio {
+    background-image: url('Afueras_universidad.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: grid;
+    place-items: center;
+}
+
+#tag_inicio {
+    border: 2px solid;
+    width: 19cm;
+    height: 3cm;
+    justify-content: center;
+    background-color:rgb(255, 98, 0);
+}
+
+#inputs_1 {
+    justify-content: center;
+    align-items: center;
+    /* top: 50%;
+    left: 50%;
+    transform: translate(90%, 40%); */
+    font-family: "Arial";
+    text-align: center;
+    border: 2px solid;
+    /* padding: auto;*/
+    border-radius: 10px;
+    width: 20cm;
+    height: 8cm;
+}
+    
+
+#inputs_2 {
+        text-align: center;
+        background-color: rgb(255, 237, 165);
+        border: 2px solid;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+        font-family: Arial;
+        width: 20cm;
+        height: 16cm;
+}
+
+#inputs_3 {
+    border: 2px solid;
+    text-align: center;
+    font-family: "Arial";
+    background-color: rgb(255, 237, 165);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 20cm;
+    height: 12cm;
+}
+
+#inputs_4 {
+    border: 2px solid;
+    text-align: justify;
+    font-family: "Arial";
+    background-color: rgb(255, 237, 165);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 21cm;
+    height: 6cm;
+}
+
+#inputs_5 {
+    border: 2px solid;
+    text-align: center;
+    font-family: "Arial";
+    background-color: rgb(255, 237, 165);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 20cm;
+    height: 7cm;
+}
+
+
+#inputs_6 {
+    border: 2px solid;
+    text-align: center;
+    font-family: "Arial";
+    background-color: rgb(255, 237, 165);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 20cm;
+    height: 8cm;
+}
+
+#inputs_7 {
+    border: 2px solid;
+    text-align: center;
+    font-family: "Arial";
+    background-color: rgb(255, 237, 165);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 20cm;
+    height: 7cm;
+}
+
+#inputs_8 {
+    border: 2px solid;
+    text-align: center;
+    font-family: "Arial";
+    background-color: rgb(255, 237, 165);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 20cm;
+    height: 5.5cm;
+}
+
+p.dato {
+    text-align:justify;
+}
+
+h1 {
+    font-family: Arial;
+}
+
+#tabla {
+    width: 30%;
+    font-size: 14px;
+}
+
+
+/* <!-- Cierre del codigo <> </> --> */
